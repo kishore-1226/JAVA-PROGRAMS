@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class Main{
+  public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    double bill=sc.nextDouble();
+    double discount;
+    if(bill>5000){
+      discount=20;
+    }
+    else if(bill>3000){
+      discount=10;
+    }
+    else if(bill>1000){
+      discount=5;
+    }
+    else{
+      discount=0;
+    }
+    double dis=bill*discount/100;
+    double f=bill-dis;
+    System.out.println(f);
+
+  }
+}
